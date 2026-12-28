@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- Source of hero.png. Open at 1600x700 and take a screenshot at scale 1. -->
+<html lang="en">
+<meta charset="utf-8">
+<title>Profile hero</title>
+<style>
+  * { box-sizing: border-box; margin: 0 }
+  body { width: 1600px; height: 700px; padding: 0 80px; background: #0b1220; color: #fff;
+         font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+         display: grid; grid-template-columns: 590px 1fr; gap: 70px; align-items: center }
+  h1 { font-size: 66px; line-height: 1.14; font-weight: 700; letter-spacing: -1.2px }
+  .intro { margin-top: 30px; font-size: 29px; line-height: 1.5; color: #a9b6c9 }
+  ul { list-style: none; padding: 0; display: grid; gap: 18px }
+  li { display: flex; align-items: center; gap: 28px; height: 132px; padding: 0 28px;
+       border: 2px solid var(--line); border-radius: 20px; background: var(--fill) }
+  li img { width: 84px; height: 84px }
+  b { display: block; font-size: 25px; font-weight: 600; color: var(--accent) }
+  span { display: block; margin-top: 7px; font-size: 31px; font-weight: 600 }
+</style>
+<body>
+  <div>
+    <h1>Sudeep Chakravarty</h1>
+    <p class="intro">MSc student in Advanced Computer Science with Data Science, moving into AI/ML engineering.</p>
+  </div>
+  <ul>
+    <li style="--fill:#11203a;--line:#27406a;--accent:#6fb0f5"><img src="triagebench.svg" alt="">
+      <div><b>TriageBench</b><span>When is a fine-tuned LLM worth it?</span></div></li>
+    <li style="--fill:#0c2622;--line:#1b4d42;--accent:#1fc39e"><img src="sentinel-rag.svg" alt="">
+      <div><b>Sentinel-RAG</b><span>Why did the RAG system fail?</span></div></li>
+    <li style="--fill:#1c1633;--line:#3d3163;--accent:#a884ff"><img src="neuralroute.svg" alt="">
+      <div><b>NeuralRoute</b><span>Which model should answer this request?</span></div></li>
+    <li style="--fill:#1c1408;--line:#4f3a15;--accent:#f5a524"><img src="aether-ai-workspace.svg" alt="">
+      <div><b>Aether AI Workspace</b><span>Where did this answer come from?</span></div></li>
+  </ul>
+</body>
+</html>
