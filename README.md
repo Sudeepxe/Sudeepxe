@@ -6,7 +6,7 @@
 
 [Projects](#projects) · [Currently learning](#currently-learning) · [Tech and tools](#tech-and-tools) · [Goals](#goals) · [Connect](#lets-connect)
 
-<img src="assets/hero.png" alt="Sudeep Chakravarty, MSc student moving into AI/ML engineering. Four projects and the question behind each. TriageBench: when is a fine-tuned LLM worth it? Sentinel-RAG: why did the RAG system fail? NeuralRoute: which model should answer this request? Aether AI Workspace: where did this answer come from?" width="1000">
+<img src="assets/hero.png" alt="Sudeep Chakravarty, MSc student moving into AI/ML engineering. Four projects and the question behind each. TriageBench: when is a fine-tuned LLM worth it? Sentinel-RAG: why did the RAG system fail? NeuralRoute: which model should answer? Aether AI Workspace: where did this answer come from?" width="1000">
 
 </div>
 
@@ -26,7 +26,7 @@ Each project starts from one question. Its README gives the measured results, an
 
 A benchmark of five approaches, from TF-IDF to a QLoRA fine-tune, on 122,496 real Eclipse Platform issues. It also tests each one on issues filed after the training period.
 
-- **Finding:** averaged over components, TF-IDF, DistilBERT and QLoRA finish level (macro-F1 0.61 to 0.63), while median latency runs from 0.21 ms to 218 ms. All three lose 0.15 to 0.20 on the later issues.
+- **Finding:** averaged over components, TF-IDF, DistilBERT and QLoRA are too close to separate (macro-F1 0.61 to 0.63, overlapping intervals), while median latency runs from 0.21 ms to 218 ms. All three lose 0.15 to 0.20 on the later issues.
 - **Limits:** one laptop, one issue tracker, and no comparison with a frontier API.
 - **Built with:** Python, scikit-learn, PyTorch, Hugging Face Transformers, MLX
 
