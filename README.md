@@ -16,9 +16,7 @@ I'm early in this transition and I'm being upfront about it: this profile tracks
 
 ## Projects
 
-Each project starts from one question. Its README gives the measured results, and also says what was simulated, what was never tested and what didn't work.
-
-<!-- Live demos: once a demo's public URL has been tested, add " · [**Live demo**](URL)" to the end of that project's links line. -->
+Each project starts from one question. Its README gives the measured results, and also says what was simulated, what was never tested and what didn't work. Each live demo is a light version that runs in your browser, with no account needed.
 
 ### <img src="assets/triagebench.svg" alt="" width="28" align="top"> [TriageBench](https://github.com/Sudeepxe/TriageBench)
 
@@ -30,7 +28,7 @@ A benchmark of five approaches, from TF-IDF to a QLoRA fine-tune, on 122,496 rea
 - **Limits:** one laptop, one issue tracker, and no comparison with a frontier API.
 - **Built with:** Python, scikit-learn, PyTorch, Hugging Face Transformers, MLX
 
-[Results](https://github.com/Sudeepxe/TriageBench#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/TriageBench#system-architecture) · [Limitations](https://github.com/Sudeepxe/TriageBench#limitations)
+[Results](https://github.com/Sudeepxe/TriageBench#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/TriageBench#system-architecture) · [Limitations](https://github.com/Sudeepxe/TriageBench#limitations) · [**Live demo**](https://sudeepxe12-triagebench.static.hf.space)
 
 ### <img src="assets/sentinel-rag.svg" alt="" width="28" align="top"> [Sentinel-RAG](https://github.com/Sudeepxe/sentinel-rag)
 
@@ -42,7 +40,7 @@ A toolkit that measures retrieval, citations and refusals separately, diagnoses 
 - **Limits:** 53 synthetic questions and an offline generator that copies sentences. No real LLM has been evaluated.
 - **Built with:** Python, BM25, NumPy, Pydantic, FastAPI, Typer
 
-[Results](https://github.com/Sudeepxe/sentinel-rag#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/sentinel-rag#system-architecture) · [Limitations](https://github.com/Sudeepxe/sentinel-rag#limitations)
+[Results](https://github.com/Sudeepxe/sentinel-rag#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/sentinel-rag#system-architecture) · [Limitations](https://github.com/Sudeepxe/sentinel-rag#limitations) · [**Live demo**](https://sudeepxe12-sentinel-rag.static.hf.space)
 
 ### <img src="assets/neuralroute.svg" alt="" width="28" align="top"> [NeuralRoute](https://github.com/Sudeepxe/neuralroute)
 
@@ -54,7 +52,7 @@ A router that predicts how well each candidate model would handle a request, wei
 - **Limits:** the models, prices and quality scores are all simulated. No real language model has been routed.
 - **Built with:** Python, scikit-learn, FastAPI, Prometheus client, Docker
 
-[Results](https://github.com/Sudeepxe/neuralroute#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/neuralroute#system-architecture) · [Limitations](https://github.com/Sudeepxe/neuralroute#limitations)
+[Results](https://github.com/Sudeepxe/neuralroute#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/neuralroute#system-architecture) · [Limitations](https://github.com/Sudeepxe/neuralroute#limitations) · [**Live demo**](https://sudeepxe12-neuralroute.static.hf.space)
 
 ### <img src="assets/aether-ai-workspace.svg" alt="" width="28" align="top"> [Aether AI Workspace](https://github.com/Sudeepxe/aether-ai-workspace)
 
@@ -66,7 +64,7 @@ A multi-tenant workspace for asking questions of private documents. It cites the
 - **Limits:** tested with a local embedder that matches words, not meaning. Faithfulness has not been measured.
 - **Built with:** Python, FastAPI, PostgreSQL with pgvector, Redis, React, TypeScript, Docker
 
-[Results](https://github.com/Sudeepxe/aether-ai-workspace#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/aether-ai-workspace#system-architecture) · [Limitations](https://github.com/Sudeepxe/aether-ai-workspace#limitations)
+[Results](https://github.com/Sudeepxe/aether-ai-workspace#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/aether-ai-workspace#system-architecture) · [Limitations](https://github.com/Sudeepxe/aether-ai-workspace#limitations) · [**Live demo**](https://sudeepxe12-aether-ai-workspace.static.hf.space)
 
 ## Currently Learning
 
