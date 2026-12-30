@@ -1,36 +1,49 @@
 <!doctype html>
-<!-- Source of hero.png. Open at 1600x700 and take a screenshot at scale 1. -->
+<!-- Source of hero.png and hero-mobile.png.
+     hero.png: open at 1600x640. hero-mobile.png: open at 800x880. Screenshot at scale 1. -->
 <html lang="en">
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
 <title>Profile hero</title>
 <style>
   * { box-sizing: border-box; margin: 0 }
-  body { width: 1600px; height: 700px; padding: 0 80px; background: #0b1220; color: #fff;
+  body { width: 1600px; height: 640px; padding: 0 80px; background: #0b1220; color: #fff;
          font-family: Inter, "Helvetica Neue", Arial, sans-serif;
-         display: grid; grid-template-columns: 590px 1fr; gap: 70px; align-items: center }
-  h1 { font-size: 66px; line-height: 1.14; font-weight: 700; letter-spacing: -1.2px }
-  .intro { margin-top: 30px; font-size: 29px; line-height: 1.5; color: #a9b6c9 }
-  ul { list-style: none; padding: 0; display: grid; gap: 18px }
-  li { display: flex; align-items: center; gap: 28px; height: 132px; padding: 0 28px;
-       border: 2px solid var(--line); border-radius: 20px; background: var(--fill) }
-  li img { width: 84px; height: 84px }
-  b { display: block; font-size: 25px; font-weight: 600; color: var(--accent) }
-  span { display: block; margin-top: 7px; font-size: 31px; font-weight: 600 }
+         display: grid; grid-template-columns: 730px 1fr; gap: 70px; align-items: center }
+  h1 { font-size: 70px; line-height: 1.12; font-weight: 700; letter-spacing: -1.6px; white-space: nowrap }
+  .field { margin-top: 18px; font-size: 34px; font-weight: 600; color: #6fb0f5 }
+  .focus { margin-top: 26px; font-size: 27px; line-height: 1.5; color: #c6d0de }
+  .study { margin-top: 34px; padding-left: 22px; border-left: 4px solid #6fb0f5;
+           font-size: 24px; line-height: 1.55; color: #a9b6c9 }
+  ul { list-style: none; padding: 0; display: grid; gap: 16px }
+  li { display: flex; align-items: center; gap: 24px; height: 118px; padding: 0 26px;
+       border: 2px solid var(--line); border-radius: 18px; background: var(--fill) }
+  li img { width: 72px; height: 72px }
+  b { display: block; font-size: 28px; font-weight: 600; color: var(--accent) }
+  span { display: block; margin-top: 6px; font-size: 24px; color: #e6ebf2 }
+  @media (max-width: 1000px) {
+    body { width: 800px; height: 880px; padding: 0 48px; grid-template-columns: 1fr; gap: 44px; align-content: center }
+    h1 { font-size: 68px } .field { font-size: 38px } .focus { font-size: 32px } .study { font-size: 30px }
+    ul { grid-template-columns: 1fr 1fr } li { height: 128px; padding: 0 20px; gap: 18px }
+    li img { width: 60px; height: 60px } b { font-size: 30px; line-height: 1.2 } span { display: none }
+  }
 </style>
 <body>
   <div>
     <h1>Sudeep Chakravarty</h1>
-    <p class="intro">MSc student in Advanced Computer Science with Data Science, moving into AI/ML engineering.</p>
+    <p class="field">AI/ML and Software Engineering</p>
+    <p class="focus">Machine learning, RAG systems and AI infrastructure</p>
+    <p class="study">MSc Advanced Computer Science with Data Science<br>University of Strathclyde</p>
   </div>
   <ul>
     <li style="--fill:#11203a;--line:#27406a;--accent:#6fb0f5"><img src="triagebench.svg" alt="">
-      <div><b>TriageBench</b><span>When is a fine-tuned LLM worth it?</span></div></li>
-    <li style="--fill:#0c2622;--line:#1b4d42;--accent:#1fc39e"><img src="sentinel-rag.svg" alt="">
-      <div><b>Sentinel-RAG</b><span>Why did the RAG system fail?</span></div></li>
-    <li style="--fill:#1c1633;--line:#3d3163;--accent:#a884ff"><img src="neuralroute.svg" alt="">
-      <div><b>NeuralRoute</b><span>Which model should answer?</span></div></li>
+      <div><b>TriageBench</b><span>ML benchmarking</span></div></li>
     <li style="--fill:#1c1408;--line:#4f3a15;--accent:#f5a524"><img src="aether-ai-workspace.svg" alt="">
-      <div><b>Aether AI Workspace</b><span>Where did this answer come from?</span></div></li>
+      <div><b>Aether AI Workspace</b><span>Full-stack RAG application</span></div></li>
+    <li style="--fill:#0c2622;--line:#1b4d42;--accent:#1fc39e"><img src="sentinel-rag.svg" alt="">
+      <div><b>Sentinel-RAG</b><span>RAG evaluation and security testing</span></div></li>
+    <li style="--fill:#1c1633;--line:#3d3163;--accent:#a884ff"><img src="neuralroute.svg" alt="">
+      <div><b>NeuralRoute</b><span>ML-based model routing</span></div></li>
   </ul>
 </body>
 </html>

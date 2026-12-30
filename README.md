@@ -1,95 +1,147 @@
 <div align="center">
 
-# Hi, I'm Sudeep Chakravarty 👋
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.png">
+  <img src="assets/hero.png" alt="Sudeep Chakravarty. AI/ML and Software Engineering: machine learning, RAG systems and AI infrastructure. MSc Advanced Computer Science with Data Science, University of Strathclyde. Projects: TriageBench, Aether AI Workspace, Sentinel-RAG and NeuralRoute." width="1000">
+</picture>
 
-**MSc Computer Science (Data Science) Student · Transitioning into AI/ML Engineering**
+# Sudeep Chakravarty
 
-[Projects](#projects) · [Currently learning](#currently-learning) · [Tech and tools](#tech-and-tools) · [Goals](#goals) · [Connect](#lets-connect)
+**MSc Advanced Computer Science with Data Science · Machine learning, RAG systems and AI infrastructure**
 
-<img src="assets/hero.png" alt="Sudeep Chakravarty, MSc student moving into AI/ML engineering. Four projects and the question behind each. TriageBench: when is a fine-tuned LLM worth it? Sentinel-RAG: why did the RAG system fail? NeuralRoute: which model should answer? Aether AI Workspace: where did this answer come from?" width="1000">
+Open to entry-level AI/ML, software engineering and data science roles
+
+[Projects](#featured-projects) · [Skills](#technical-skills) · [Education](#education) · [Contact](#contact) · [LinkedIn](https://www.linkedin.com/in/sudeep-chakravarty/)
 
 </div>
 
-I'm an MSc student in Advanced Computer Science with Data Science (UK, Jan 2026 intake), building toward a career as an AI/ML Engineer. I bring a background in project management and Agile delivery, and I'm now deliberately building the technical foundation - math, statistics, Python, and machine learning - to move into applied ML work.
+## About
 
-I'm early in this transition and I'm being upfront about it: this profile tracks what I'm actually learning, not a finished skill set.
+I'm an MSc student at the University of Strathclyde. I build machine learning and retrieval-augmented generation (RAG) systems, then test where they break.
 
-## Projects
+The problems that interest me most are practical ones: when a fine-tuned model is worth its cost, why a RAG system gives a wrong answer, how to choose between models on quality, price and latency, and how to keep one customer's data separate from another's.
 
-Each project starts from one question. Its README gives the measured results, and also says what was simulated, what was never tested and what didn't work. Each live demo is a light version that runs in your browser, with no account needed.
+I'm looking for an entry-level role in AI/ML engineering, machine learning, AI application development, software engineering, data science or RAG infrastructure. I also bring a background in project management and Agile delivery.
+
+## Featured projects
+
+These are personal projects, not commercial deployments. Each README reports measured results along with what was simulated or never tested. The live demos run in your browser and need no account.
 
 ### <img src="assets/triagebench.svg" alt="" width="28" align="top"> [TriageBench](https://github.com/Sudeepxe/TriageBench)
 
-**When is a fine-tuned LLM worth it for issue routing?**
+<a href="https://github.com/Sudeepxe/TriageBench"><img src="assets/preview-triagebench.png" alt="TriageBench results: macro-F1 and median latency for five approaches to routing issues" width="400" align="right"></a>
 
-A benchmark of five approaches, from TF-IDF to a QLoRA fine-tune, on 122,496 real Eclipse Platform issues. It also tests each one on issues filed after the training period.
+**Machine learning benchmark**
 
-- **Finding:** averaged over components, TF-IDF, DistilBERT and QLoRA are too close to separate (macro-F1 0.61 to 0.63, overlapping intervals), while median latency runs from 0.21 ms to 218 ms. All three lose 0.15 to 0.20 on the later issues.
-- **Limits:** one laptop, one issue tracker, and no comparison with a frontier API.
-- **Built with:** Python, scikit-learn, PyTorch, Hugging Face Transformers, MLX
+Compares TF-IDF, DistilBERT, two prompting styles and a QLoRA fine-tune at routing 122,496 real Eclipse issues to the right component. It also tests them on issues filed years after the training data.
 
-[Results](https://github.com/Sudeepxe/TriageBench#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/TriageBench#system-architecture) · [Limitations](https://github.com/Sudeepxe/TriageBench#limitations) · [**Live demo**](https://sudeepxe12-triagebench.static.hf.space)
+**Result:** averaged over components, the three trained models are too close to separate (macro-F1 0.61 to 0.63), while median latency runs from 0.21 ms to 218 ms.
 
-### <img src="assets/sentinel-rag.svg" alt="" width="28" align="top"> [Sentinel-RAG](https://github.com/Sudeepxe/sentinel-rag)
+**Stack:** Python, scikit-learn, PyTorch, Hugging Face Transformers, MLX
 
-**Why does a RAG system fail, and did the fix work?**
+**[Live demo](https://sudeepxe12-triagebench.static.hf.space)** · **[Code](https://github.com/Sudeepxe/TriageBench)** · [Results](https://github.com/Sudeepxe/TriageBench#results-and-benchmarks)
 
-A toolkit that measures retrieval, citations and refusals separately, diagnoses each failure, attacks the pipeline with poisoned documents, and accepts a repair only after a controlled experiment.
+<sub>The demo runs the TF-IDF model live. Results for the larger models are stored.</sub>
 
-- **Finding:** perfect retrieval did not mean good behaviour. The baseline reaches a recall@5 of 1.00, yet answers 4 of the 6 questions it should refuse. Only 1 of 7 proposed repairs passed the acceptance test.
-- **Limits:** 53 synthetic questions and an offline generator that copies sentences. No real LLM has been evaluated.
-- **Built with:** Python, BM25, NumPy, Pydantic, FastAPI, Typer
-
-[Results](https://github.com/Sudeepxe/sentinel-rag#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/sentinel-rag#system-architecture) · [Limitations](https://github.com/Sudeepxe/sentinel-rag#limitations) · [**Live demo**](https://sudeepxe12-sentinel-rag.static.hf.space)
-
-### <img src="assets/neuralroute.svg" alt="" width="28" align="top"> [NeuralRoute](https://github.com/Sudeepxe/neuralroute)
-
-**Which model should answer this request?**
-
-A router that predicts how well each candidate model would handle a request, weighs that against cost, latency and failure risk, and explains its choice.
-
-- **Finding:** in simulation, mean quality is 0.776 against 0.661 for fixed rules, at 1.9 times the cost. Always using the strongest model scores 0.805, and NeuralRoute costs 25% less than that.
-- **Limits:** the models, prices and quality scores are all simulated. No real language model has been routed.
-- **Built with:** Python, scikit-learn, FastAPI, Prometheus client, Docker
-
-[Results](https://github.com/Sudeepxe/neuralroute#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/neuralroute#system-architecture) · [Limitations](https://github.com/Sudeepxe/neuralroute#limitations) · [**Live demo**](https://sudeepxe12-neuralroute.static.hf.space)
+<br clear="both">
 
 ### <img src="assets/aether-ai-workspace.svg" alt="" width="28" align="top"> [Aether AI Workspace](https://github.com/Sudeepxe/aether-ai-workspace)
 
-**Where did this answer come from?**
+<a href="https://github.com/Sudeepxe/aether-ai-workspace"><img src="assets/preview-aether-ai-workspace.png" alt="Aether refusing a question before a policy is uploaded, then answering it with the source named" width="400" align="right"></a>
 
-A multi-tenant workspace for asking questions of private documents. It cites the passages it retrieved, refuses when it finds nothing relevant, and keeps tenants apart inside the database.
+**Full-stack RAG application**
 
-- **Finding:** all 20 basic test cases were cited or refused correctly. On a harder 53-question set, search found 59.5% of the relevant passages, and the first refusal check stopped none of 10 near-topic trick questions.
-- **Limits:** tested with a local embedder that matches words, not meaning. Faithfulness has not been measured.
-- **Built with:** Python, FastAPI, PostgreSQL with pgvector, Redis, React, TypeScript, Docker
+A multi-tenant workspace for asking questions of private documents. It cites the passages it retrieved, refuses when it finds nothing relevant, and separates tenants with PostgreSQL row-level security.
 
-[Results](https://github.com/Sudeepxe/aether-ai-workspace#results-and-benchmarks) · [Architecture](https://github.com/Sudeepxe/aether-ai-workspace#system-architecture) · [Limitations](https://github.com/Sudeepxe/aether-ai-workspace#limitations) · [**Live demo**](https://sudeepxe12-aether-ai-workspace.static.hf.space)
+**Result:** all 20 basic test cases were cited or refused correctly. On a harder set, search found 59.5% of the relevant passages, using a local embedder that matches words rather than meaning.
 
-## Currently Learning
+**Stack:** Python, FastAPI, PostgreSQL with pgvector, Redis, React, TypeScript, Docker
 
-- Python for data analysis and machine learning (NumPy, Pandas, scikit-learn fundamentals)
-- Statistics and linear algebra foundations for ML
-- SQL for data querying and analysis
-- Core ML concepts: supervised learning, model evaluation, feature engineering
+**[Live demo](https://sudeepxe12-aether-ai-workspace.static.hf.space)** · **[Code](https://github.com/Sudeepxe/aether-ai-workspace)** · [Results](https://github.com/Sudeepxe/aether-ai-workspace#results-and-benchmarks)
 
-## Tech and Tools
+<sub>The demo is a light version of the document search, with no language model. The full application runs locally and is not hosted.</sub>
 
-- Languages: Python, SQL
-- Data and Analysis: Pandas, NumPy, Excel, Power BI
-- ML Fundamentals: scikit-learn (learning), statistics
-- Project and Delivery background: Jira, Trello, Confluence, Agile/Scrum
+<br clear="both">
 
-The tools behind each project are listed with it above.
+### <img src="assets/sentinel-rag.svg" alt="" width="28" align="top"> [Sentinel-RAG](https://github.com/Sudeepxe/sentinel-rag)
 
-## Goals
+<a href="https://github.com/Sudeepxe/sentinel-rag"><img src="assets/preview-sentinel-rag.png" alt="Sentinel-RAG baseline: perfect recall, but 7 of 53 answer-or-refuse decisions are wrong" width="400" align="right"></a>
 
-- Short-term: Build a solid ML foundation through my MSc and hands-on projects; land an entry-level AI/ML Engineer or Applied ML role.
-- Long-term: Combine my technical and project-delivery background to lead applied AI initiatives, and eventually build something of my own.
+**RAG evaluation and security testing**
 
-## Let's Connect
+Scores retrieval, citations and refusals separately, diagnoses each failure, attacks the pipeline with poisoned documents, and accepts a fix only after a controlled experiment.
 
-- LinkedIn: https://www.linkedin.com/in/sudeep-chakravarty-51142422b
-- Email: sudeepc380@gmail.com
+**Result:** the baseline has perfect recall@5, yet answers 4 of the 6 questions it should refuse. Only 1 of 7 proposed repairs passed the acceptance test.
 
-*"Success doesn't come from what you do occasionally, it comes from what you do consistently."*
+**Stack:** Python, BM25, NumPy, Pydantic, FastAPI, Typer
+
+**[Live demo](https://sudeepxe12-sentinel-rag.static.hf.space)** · **[Code](https://github.com/Sudeepxe/sentinel-rag)** · [Results](https://github.com/Sudeepxe/sentinel-rag#results-and-benchmarks)
+
+<sub>The demo runs the pipeline live on invented documents. Answers are copied from the text, and no LLM has been evaluated.</sub>
+
+<br clear="both">
+
+### <img src="assets/neuralroute.svg" alt="" width="28" align="top"> [NeuralRoute](https://github.com/Sudeepxe/neuralroute)
+
+<a href="https://github.com/Sudeepxe/neuralroute"><img src="assets/preview-neuralroute.png" alt="NeuralRoute sending three requests to three different simulated models" width="400" align="right"></a>
+
+**ML-based model routing**
+
+Predicts how well each candidate model would handle a request, weighs that against cost, latency and failure risk, and explains its choice. Timeouts, retries and circuit breakers handle failing models.
+
+**Result:** in simulation, mean quality is 0.776 against 0.661 for fixed rules, at 1.9 times the cost. Always using the strongest model scores 0.805, and NeuralRoute costs 25% less than that.
+
+**Stack:** Python, scikit-learn, pandas, FastAPI, Prometheus client, Docker
+
+**[Live demo](https://sudeepxe12-neuralroute.static.hf.space)** · **[Code](https://github.com/Sudeepxe/neuralroute)** · [Results](https://github.com/Sudeepxe/neuralroute#results-and-benchmarks)
+
+<sub>The demo runs the trained router live. The models it chooses between are simulated, with no real provider connected.</sub>
+
+<br clear="both">
+
+## Technical skills
+
+Everything in this table is used in a public repository on this profile.
+
+| Area | Technologies |
+|---|---|
+| **Programming languages** | Python, TypeScript, JavaScript, SQL, R |
+| **Machine learning and AI** | scikit-learn, PyTorch, Hugging Face Transformers, MLX, QLoRA fine-tuning, pandas, NumPy, RAG, BM25 and hybrid search, model evaluation |
+| **Backend development** | FastAPI, Pydantic, asyncpg, Alembic, Redis Streams, server-sent events, Typer |
+| **Frontend development** | React, Vite, Tailwind CSS, TanStack Query, Zustand |
+| **Databases and storage** | PostgreSQL, pgvector, Redis, MinIO, MySQL |
+| **DevOps and infrastructure** | Docker, Docker Compose, GitHub Actions, OpenTelemetry, Prometheus, Grafana |
+| **Development tools** | Git, uv, pytest, Hypothesis, Ruff, mypy, Vitest, Playwright, CodeQL, Trivy |
+
+I have also used Excel, Power BI, Jira, Confluence and Trello outside these repositories.
+
+## Education
+
+**MSc Advanced Computer Science with Data Science**<br>
+University of Strathclyde, United Kingdom<br>
+Expected completion: January 2027
+
+Selected coursework:
+
+- [Portfolio optimisation with genetic algorithms](https://github.com/Sudeepxe/portfolio-optimization-ga): balancing risk and return, in R
+- [Spotify popularity and genre prediction](https://github.com/Sudeepxe/spotify-ml-project): regression and classification with scikit-learn (group project)
+- [Biscuit factory data modelling](https://github.com/Sudeepxe/distributed-information-systems-biscuit-factory): one business modelled in SQL, XML and an OWL ontology (group project)
+
+## GitHub activity
+
+Automated checks on the main branch, live from GitHub Actions:
+
+| Project | Checks |
+|---|---|
+| TriageBench | [![TriageBench CI status](https://github.com/Sudeepxe/TriageBench/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sudeepxe/TriageBench/actions/workflows/ci.yml) |
+| Aether AI Workspace | [![Aether CI status](https://github.com/Sudeepxe/aether-ai-workspace/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sudeepxe/aether-ai-workspace/actions/workflows/ci.yml) |
+| Sentinel-RAG | [![Sentinel-RAG PR checks status](https://github.com/Sudeepxe/sentinel-rag/actions/workflows/pr.yml/badge.svg?branch=main)](https://github.com/Sudeepxe/sentinel-rag/actions/workflows/pr.yml) |
+| NeuralRoute | [![NeuralRoute CI status](https://github.com/Sudeepxe/neuralroute/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sudeepxe/neuralroute/actions/workflows/ci.yml) |
+
+GitHub's own contribution graph is further down this profile, and every project is under [Repositories](https://github.com/Sudeepxe?tab=repositories).
+
+## Contact
+
+- **LinkedIn:** [linkedin.com/in/sudeep-chakravarty](https://www.linkedin.com/in/sudeep-chakravarty/)
+- **Email:** [sudeepc380@gmail.com](mailto:sudeepc380@gmail.com)
+- **GitHub:** [github.com/Sudeepxe](https://github.com/Sudeepxe)
