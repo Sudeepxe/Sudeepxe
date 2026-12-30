@@ -29,7 +29,7 @@ These are personal projects, not commercial deployments. Each README reports mea
 
 ### <img src="assets/triagebench.svg" alt="" width="28" align="top"> [TriageBench](https://github.com/Sudeepxe/TriageBench)
 
-<a href="https://github.com/Sudeepxe/TriageBench"><img src="assets/preview-triagebench.png" alt="TriageBench results: macro-F1 and median latency for five approaches to routing issues" width="400" align="right"></a>
+<a href="https://github.com/Sudeepxe/TriageBench"><img src="assets/preview-triagebench.png" alt="TriageBench results: macro-F1 and median latency for five approaches to routing issues" width="330" align="right"></a>
 
 **Machine learning benchmark**
 
@@ -47,7 +47,7 @@ Compares TF-IDF, DistilBERT, two prompting styles and a QLoRA fine-tune at routi
 
 ### <img src="assets/aether-ai-workspace.svg" alt="" width="28" align="top"> [Aether AI Workspace](https://github.com/Sudeepxe/aether-ai-workspace)
 
-<a href="https://github.com/Sudeepxe/aether-ai-workspace"><img src="assets/preview-aether-ai-workspace.png" alt="Aether refusing a question before a policy is uploaded, then answering it with the source named" width="400" align="right"></a>
+<a href="https://github.com/Sudeepxe/aether-ai-workspace"><img src="assets/preview-aether-ai-workspace.png" alt="Aether refusing a question before a policy is uploaded, then answering it with the source named" width="330" align="right"></a>
 
 **Full-stack RAG application**
 
@@ -65,7 +65,7 @@ A multi-tenant workspace for asking questions of private documents. It cites the
 
 ### <img src="assets/sentinel-rag.svg" alt="" width="28" align="top"> [Sentinel-RAG](https://github.com/Sudeepxe/sentinel-rag)
 
-<a href="https://github.com/Sudeepxe/sentinel-rag"><img src="assets/preview-sentinel-rag.png" alt="Sentinel-RAG baseline: perfect recall, but 7 of 53 answer-or-refuse decisions are wrong" width="400" align="right"></a>
+<a href="https://github.com/Sudeepxe/sentinel-rag"><img src="assets/preview-sentinel-rag.png" alt="Sentinel-RAG baseline: perfect recall, but 7 of 53 answer-or-refuse decisions are wrong" width="330" align="right"></a>
 
 **RAG evaluation and security testing**
 
@@ -83,7 +83,7 @@ Scores retrieval, citations and refusals separately, diagnoses each failure, att
 
 ### <img src="assets/neuralroute.svg" alt="" width="28" align="top"> [NeuralRoute](https://github.com/Sudeepxe/neuralroute)
 
-<a href="https://github.com/Sudeepxe/neuralroute"><img src="assets/preview-neuralroute.png" alt="NeuralRoute sending three requests to three different simulated models" width="400" align="right"></a>
+<a href="https://github.com/Sudeepxe/neuralroute"><img src="assets/preview-neuralroute.png" alt="NeuralRoute sending three requests to three different simulated models" width="330" align="right"></a>
 
 **ML-based model routing**
 
@@ -109,7 +109,7 @@ Everything in this table is used in a public repository on this profile.
 | **Machine learning and AI** | scikit-learn, PyTorch, Hugging Face Transformers, MLX, QLoRA fine-tuning, pandas, NumPy, RAG, BM25 and hybrid search, model evaluation |
 | **Backend development** | FastAPI, Pydantic, asyncpg, Alembic, Redis Streams, server-sent events, Typer |
 | **Frontend development** | React, Vite, Tailwind CSS, TanStack Query, Zustand |
-| **Databases and storage** | PostgreSQL, pgvector, Redis, MinIO, MySQL |
+| **Databases and storage** | PostgreSQL, pgvector, Redis, MinIO |
 | **DevOps and infrastructure** | Docker, Docker Compose, GitHub Actions, OpenTelemetry, Prometheus, Grafana |
 | **Development tools** | Git, uv, pytest, Hypothesis, Ruff, mypy, Vitest, Playwright, CodeQL, Trivy |
 
@@ -125,7 +125,6 @@ Selected coursework:
 
 - [Portfolio optimisation with genetic algorithms](https://github.com/Sudeepxe/portfolio-optimization-ga): balancing risk and return, in R
 - [Spotify popularity and genre prediction](https://github.com/Sudeepxe/spotify-ml-project): regression and classification with scikit-learn (group project)
-- [Biscuit factory data modelling](https://github.com/Sudeepxe/distributed-information-systems-biscuit-factory): one business modelled in SQL, XML and an OWL ontology (group project)
 
 ## GitHub activity
 
